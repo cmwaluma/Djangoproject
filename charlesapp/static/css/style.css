@@ -1,0 +1,37 @@
+h1{
+    color:white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+    padding: 15px;
+    background-color: darkcyan;
+    margin-top: 0;
+    width: 100%;
+}
+a{
+    text-decoration: none;
+    size: 20px;
+    color: black;
+}
+a :hover{
+    color: aqua;
+}
+button:hover{
+    color: cadetblue;
+}
+button{
+    size: 20px;
+    border-radius: 5px;
+    padding: 10px;
+    cursor: pointer;
+    margin-top: 0;
+    padding: 10px;
+    width: 150px;
+}
+
+body{
+     background-color: gray;
+    margin-top: auto;
+    margin-bottom: auto;
+    margin-left: auto;
+    margin-right: auto;
+}
